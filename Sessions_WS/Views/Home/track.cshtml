@@ -1,0 +1,29 @@
+
+@{
+    ViewData["Title"] = "Track";
+}
+<h2>Track</h2>
+<form method="post">
+    <div>
+        <div>
+            <label>Username: </label>
+            <span>@ViewData["username"]
+                <button type="submit" formaction="Logout">Logout</button>
+            </span> 
+        </div> <br>
+        
+        <div>
+            <label>Click me: </label>
+                <!--formaction overrides the main form action.
+                The Destination: It sends the form data to the Track endpoint.
+                The Query String: It attaches ?clickedBtn=2 to the URL. way of telling your server exactly which button was clicked. -->
+                <button type="submit" formaction="Track?clickedBtn=0">0</button>
+                <button type="submit" formaction="Track?clickedBtn=1">1</button>
+                <button type="submit" formaction="Track?clickedBtn=2">2</button>
+        </div><br/>
+        <div>
+            <label>Click History: </label>
+            <span>@ViewData["history"]</span>
+        </div>
+    </div>   
+</form>

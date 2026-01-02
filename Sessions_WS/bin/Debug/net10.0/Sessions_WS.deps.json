@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Sessions_WS/1.0.0": {
+        "runtime": {
+          "Sessions_WS.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Sessions_WS/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

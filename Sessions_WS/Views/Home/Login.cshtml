@@ -1,0 +1,18 @@
+
+@{
+    ViewData["Title"] = "Login";
+}
+<div>
+    <H3>Login</h3><br/>
+    @if (ViewData["error"] != null)
+    {
+        <p style="color: red; font-weight: bold;">@ViewData["error"]</p>
+    }
+    <form action="Login" method="post">
+        <div>
+            <label for="username">Username: </label>
+            <input type="text" name="username">
+            <input type="submit" name="submit">
+        </div>
+    </form>
+</div>
